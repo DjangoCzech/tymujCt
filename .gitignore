@@ -1,0 +1,31 @@
+# Ignore configuration file with sensitive data
+config.php
+
+# Ignore vendor directory (if using Composer)
+vendor/
+
+# Ignore log files
+*.log
+/logs/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.swp
+*~
+
+# Ignore uploaded files (if you add file uploads later)
+/uploads/
+
+# Keep example config
+!config.example.php
